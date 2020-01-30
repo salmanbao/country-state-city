@@ -1,12 +1,12 @@
 {
   "name": "country-state-city",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Library for fetching Country, its States and Cities",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "scripts": {
     "test": "jest",
-    "build": "tsc -p tsconfig.json"
+    "build": "node init && tsc -p tsconfig.json"
   },
   "author": "harpreetkhalsagtbit@gmail.com",
   "license": "GPL-3.0",
